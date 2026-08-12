@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap: replace YOUR_DOMAIN with your public domain or storage URL
+Sitemap: https://YOUR_DOMAIN/sitemap.xml
